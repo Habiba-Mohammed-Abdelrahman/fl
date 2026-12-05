@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+
+    </header>
+
+    <!-- Admin Dashboard -->
+
+    <main class="page-container">
+
+        <!-- Page Heading -->
+
+        <div class="page-heading">
+            <h1>University Admin Dashboard</h1>
+            <p>Manage lost and found reports across the university.</p>
+        </div>
+
+        <!-- Statistics -->
+
+        <section class="admin-stats">
+
+            <div class="admin-stat-card">
+                <h3>250</h3>
+                <p>Total Reports</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>120</h3>
+                <p>Lost Items</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>130</h3>
+                <p>Found Items</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>85</h3>
+                <p>Successful Matches</p>
+            </div>
+
+        </section>
+
+        <!-- Recent Reports -->
+
+        <section class="admin-section">
+
+            <h2>Recent Reports</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Item Name</th>
+                            <th>Type</th>
+                            <th>Faculty</th>
+                            <th>Location</th>
+                            <th>Report Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Wireless Headphones</td>
+                            <td>Found</td>
+                            <td>Engineering</td>
+                            <td>Main Library</td>
+                            <td>05 Dec 2026</td>
+                            <td><span class="status-badge active">Active</span></td>
+                            <td><a href="/item/1">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>Mobile Phone</td>
+                            <td>Lost</td>
+                            <td>Commerce</td>
+                            <td>Cafeteria</td>
+                            <td>04 Dec 2026</td>
+                            <td><span class="status-badge matched">Matched</span></td>
+                            <td><a href="/item/2">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>Notebook</td>
+                            <td>Found</td>
+                            <td>Arts</td>
+                            <td>Lecture Hall</td>
+                            <td>03 Dec 2026</td>
+                            <td><span class="status-badge active">Active</span></td>
+                            <td><a href="/item/3">View</a></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

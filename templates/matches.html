@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Matches | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/matches.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+
+    </header>
+
+    <!-- My Matches -->
+
+    <main class="page-container">
+
+        <div class="page-heading">
+            <h1>My Matches</h1>
+            <p>Possible items that may match your lost or found reports.</p>
+        </div>
+
+        <section class="matches-section">
+
+            <div class="matches-intro">
+                <h2>Possible Matches</h2>
+                <p>We found some items that may match your reports.</p>
+            </div>
+
+            <!-- Match Card 1 -->
+
+            <div class="match-card">
+
+                <div class="match-image">
+                    <span>Item Image</span>
+                </div>
+
+                <div class="match-info">
+
+                    <span class="match-label">Possible Match</span>
+
+                    <h3>Wireless Headphones</h3>
+
+                    <p>
+                        A black pair of wireless headphones found
+                        near the main library.
+                    </p>
+
+                    <div class="match-details">
+                        <span>Category: Electronics</span>
+                        <span>Location: Main Library</span>
+                        <span>Date: 05 Dec 2026</span>
+                    </div>
+
+                    <a href="/item/1" class="search-btn">View Details</a>
+
+                </div>
+
+            </div>
+
+            <!-- Match Card 2 -->
+
+            <div class="match-card">
+
+                <div class="match-image">
+                    <span>Item Image</span>
+                </div>
+
+                <div class="match-info">
+
+                    <span class="match-label">Possible Match</span>
+
+                    <h3>Black Student ID</h3>
+
+                    <p>
+                        A student ID card found near the university cafeteria.
+                    </p>
+
+                    <div class="match-details">
+                        <span>Category: Personal Items</span>
+                        <span>Location: Cafeteria</span>
+                        <span>Date: 04 Dec 2026</span>
+                    </div>
+
+                    <a href="/item/2" class="search-btn">View Details</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

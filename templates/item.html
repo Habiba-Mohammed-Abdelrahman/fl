@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Item Details | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/item.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+
+    </header>
+    <!-- Item Details -->
+
+    <main class="page-container">
+
+        <a href="/browse" class="back-link">← Back to Browse Items</a>
+
+        <div class="item-details-card">
+
+            <!-- Item Image -->
+
+            <div class="item-image">
+                <span>Item Image</span>
+            </div>
+
+            <!-- Item Information -->
+
+            <div class="item-info">
+
+                <span class="item-status found">Found Item</span>
+
+                <h1>Wireless Headphones</h1>
+
+                <p class="item-description">
+                    A pair of wireless headphones found near the main library.
+                    The item is in good condition.
+                </p>
+
+                <div class="item-details-list">
+
+                    <div class="detail">
+                        <span>Category</span>
+                        <p>Electronics</p>
+                    </div>
+
+                    <div class="detail">
+                        <span>Faculty</span>
+                        <p>Engineering</p>
+                    </div>
+
+                    <div class="detail">
+                        <span>Location</span>
+                        <p>Main Library</p>
+                    </div>
+
+                    <div class="detail">
+                        <span>Date</span>
+                        <p>05 December 2026</p>
+                    </div>
+
+                    <div class="detail">
+                        <span>Color</span>
+                        <p>Black</p>
+                    </div>
+
+                </div>
+
+                <div class="item-actions">
+                    <a href="/contact" class="report-btn">Contact Reporter</a>
+                    <a href="/browse" class="search-btn">Back to Browse</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

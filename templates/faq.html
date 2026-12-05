@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FAQ | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/faq.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+
+    </header>
+    <!-- FAQ Section -->
+
+    <main class="page-container">
+
+        <div class="page-heading">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find answers to common questions about Campus Lost & Found.</p>
+        </div>
+
+        <section class="faq-section">
+
+            <div class="faq-item">
+                <h3>1. What is Campus Lost & Found?</h3>
+                <p>
+                    It is a university platform that helps students report
+                    lost items and find items that have been reported by others.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>2. How can I report a lost item?</h3>
+                <p>
+                    Log in to your account, open the Report page, fill in the
+                    item details, and submit your report.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>3. How can I report a found item?</h3>
+                <p>
+                    Open the Report page, select Found Item, add the item
+                    information, and submit the report.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>4. How can I find my lost item?</h3>
+                <p>
+                    Browse the reported items or check the My Matches page
+                    for possible matches.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>5. What happens after submitting a report?</h3>
+                <p>
+                    Your report may be reviewed by the university admin.
+                    You can follow its status from your Student Dashboard.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>6. What is Smart Matching?</h3>
+                <p>
+                    It is a feature that suggests possible matches between
+                    lost and found items based on their information.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>7. How will I know if there is a possible match?</h3>
+                <p>
+                    You can check your Notifications page to see updates
+                    about possible matches related to your reports.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>8. Who can use the platform?</h3>
+                <p>
+                    University students can create accounts and use the
+                    platform to report and search for lost and found items.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="faq-contact">
+            <h2>Still have questions?</h2>
+            <p>Contact our team if you need further assistance.</p>
+            <a href="/contact" class="report-btn">Contact Us</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

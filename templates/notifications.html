@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Notifications | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/notifications.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+    </header>
+
+    <!-- Notifications -->
+    <main class="page-container">
+
+        <div class="page-heading">
+            <h1>My Notifications</h1>
+            <p>Stay updated with the latest activities on your reports.</p>
+        </div>
+
+        <section class="notifications-section">
+
+            <div class="notifications-header">
+                <h2>Recent Notifications</h2>
+                <a href="/notifications" class="mark-read">Mark all as read</a>
+            </div>
+
+            <!-- Notification 1 -->
+            <div class="notification-card unread">
+
+                <div class="notification-icon match-icon">
+                    <span>✓</span>
+                </div>
+
+                <div class="notification-content">
+                    <h3>Possible Match Found!</h3>
+                    <p>
+                        A possible match has been found for your lost
+                        Wireless Headphones.
+                    </p>
+                    <span class="notification-time">2 hours ago</span>
+                </div>
+
+                <a href="/matches" class="view-notification-btn">View Match</a>
+
+            </div>
+
+            <!-- Notification 2 -->
+            <div class="notification-card unread">
+
+                <div class="notification-icon report-icon">
+                    <span>!</span>
+                </div>
+
+                <div class="notification-content">
+                    <h3>Report Approved</h3>
+                    <p>
+                        Your report for Mobile Phone has been approved
+                        by the university admin.
+                    </p>
+                    <span class="notification-time">Yesterday</span>
+                </div>
+
+                <a href="/dashboard" class="view-notification-btn">View Report</a>
+
+            </div>
+
+            <!-- Notification 3 -->
+            <div class="notification-card">
+
+                <div class="notification-icon update-icon">
+                    <span>i</span>
+                </div>
+
+                <div class="notification-content">
+                    <h3>Report Status Updated</h3>
+                    <p>
+                        Your Notebook report status has been updated.
+                    </p>
+                    <span class="notification-time">3 days ago</span>
+                </div>
+
+                <a href="/dashboard" class="view-notification-btn">View Report</a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

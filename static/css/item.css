@@ -1,0 +1,193 @@
+
+/* =========================
+   Item Details Page
+========================= */
+
+/* Back Link */
+
+.back-link {
+    display: inline-block;
+    color: #168C91;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 25px;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #102A43;
+}
+
+/* =========================
+   Item Details Card
+========================= */
+
+.item-details-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 40px;
+    background-color: #FFFFFF;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #EEF2F6;
+    box-shadow: 0 4px 18px rgba(16, 42, 67, 0.07);
+}
+
+/* Item Image */
+
+.item-image {
+    min-height: 350px;
+    background-color: #E8F3F4;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #627D98;
+    font-size: 18px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+/* =========================
+   Item Information
+========================= */
+
+.item-info {
+    min-width: 0;
+}
+
+.item-info h1 {
+    color: #102A43;
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+/* Item Status */
+
+.item-status {
+    display: inline-block;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.item-status.found {
+    background-color: #E8F5EE;
+    color: #237A4B;
+}
+
+.item-status.lost {
+    background-color: #FCE4E4;
+    color: #B42318;
+}
+
+/* Description */
+
+.item-description {
+    color: #627D98;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   Item Details List
+========================= */
+
+.item-details-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.detail {
+    padding: 13px;
+    background-color: #F5F8FA;
+    border-radius: 8px;
+}
+
+.detail span {
+    color: #627D98;
+    font-size: 13px;
+}
+
+.detail p {
+    color: #102A43;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 7px;
+}
+
+/* =========================
+   Item Actions
+========================= */
+
+.item-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.item-actions a {
+    text-align: center;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 850px) {
+
+    .item-details-card {
+        gap: 25px;
+        padding: 25px;
+    }
+
+    .item-image {
+        min-height: 300px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .item-details-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .item-image {
+        min-height: 250px;
+    }
+
+    .item-info h1 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .item-details-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .item-actions {
+        flex-direction: column;
+    }
+
+    .item-actions a {
+        width: 100%;
+    }
+
+    .item-details-card {
+        padding: 17px;
+    }
+
+}

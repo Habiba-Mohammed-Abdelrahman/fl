@@ -1,0 +1,178 @@
+
+/* =========================
+   My Matches Page
+========================= */
+
+.matches-section {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Section Intro */
+
+.matches-intro {
+    margin-bottom: 25px;
+}
+
+.matches-intro h2 {
+    color: #102A43;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.matches-intro p {
+    color: #627D98;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================
+   Match Cards
+========================= */
+
+.match-card {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 25px;
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #EEF2F6;
+    box-shadow: 0 4px 15px rgba(16, 42, 67, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.match-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(22, 140, 145, 0.35);
+    box-shadow: 0 8px 22px rgba(16, 42, 67, 0.09);
+}
+
+/* Match Image */
+
+.match-image {
+    min-height: 190px;
+    background-color: #E8F3F4;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #627D98;
+    font-size: 15px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+/* Match Information */
+
+.match-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+/* Match Label */
+
+.match-label {
+    display: inline-block;
+    background-color: #E6F3F5;
+    color: #168C91;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Item Name */
+
+.match-info h3 {
+    color: #102A43;
+    font-size: 21px;
+    margin: 12px 0 8px;
+}
+
+/* Description */
+
+.match-info p {
+    color: #627D98;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Match Details */
+
+.match-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    margin-bottom: 20px;
+}
+
+.match-details span {
+    color: #627D98;
+    font-size: 13px;
+}
+
+/* View Details Button */
+
+.match-info .search-btn {
+    padding: 11px 20px;
+    font-size: 14px;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 850px) {
+
+    .matches-section {
+        max-width: 100%;
+    }
+
+    .match-card {
+        grid-template-columns: 180px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .match-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .match-image {
+        min-height: 200px;
+    }
+
+    .match-info h3 {
+        font-size: 19px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .match-card {
+        padding: 16px;
+    }
+
+    .match-details {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .match-info .search-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Items | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/browse.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse" class="active">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-container">
+
+        <div class="page-heading">
+            <h1>Browse Items</h1>
+            <p>Find lost and found items from across the university.</p>
+        </div>
+
+        <!-- Search and Filter Form -->
+        <form class="search-form" action="/browse" method="GET">
+
+            <div class="form-group">
+                <label for="keyword">Search</label>
+                <input
+                    type="text"
+                    id="keyword"
+                    name="keyword"
+                    placeholder="Search for an item...">
+            </div>
+
+            <div class="form-group">
+                <label for="status">Item Status</label>
+                <select id="status" name="status">
+                    <option value="">All Items</option>
+                    <option value="lost">Lost</option>
+                    <option value="found">Found</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="faculty">Faculty</label>
+                <input
+                    type="text"
+                    id="faculty"
+                    name="faculty"
+                    placeholder="All faculties">
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" name="category">
+                    <option value="">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="personal">Personal Belongings</option>
+                    <option value="books">Books & Notes</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <button type="submit" class="search-btn">
+                Search Items
+            </button>
+
+        </form>
+
+        <!-- Recent Reports -->
+        <div class="results-heading">
+
+            <h2>Recent Reports</h2>
+
+            <a href="/report">+ Report an Item</a>
+
+        </div>
+
+        <!-- Temporary Sample Items -->
+        <div class="items-grid">
+
+            <!-- Item 1 -->
+            <div class="item-card">
+
+                <div class="item-status found">Found</div>
+
+                <div class="item-placeholder">🎧</div>
+
+                <div class="item-info">
+
+                    <h3>Wireless Headphones</h3>
+
+                    <p>Category: Electronics</p>
+                    <p>Faculty: Faculty of Engineering</p>
+                    <p>Location: Main Library</p>
+
+                    <a href="/item/1">View Details</a>
+
+                </div>
+
+            </div>
+
+            <!-- Item 2 -->
+            <div class="item-card">
+
+                <div class="item-status lost">Lost</div>
+
+                <div class="item-placeholder">📱</div>
+
+                <div class="item-info">
+
+                    <h3>Mobile Phone</h3>
+
+                    <p>Category: Electronics</p>
+                    <p>Faculty: Faculty of Commerce</p>
+                    <p>Location: University Cafeteria</p>
+
+                    <a href="/item/2">View Details</a>
+
+                </div>
+
+            </div>
+
+            <!-- Item 3 -->
+            <div class="item-card">
+
+                <div class="item-status found">Found</div>
+
+                <div class="item-placeholder">📒</div>
+
+                <div class="item-info">
+
+                    <h3>Notebook</h3>
+
+                    <p>Category: Books & Notes</p>
+                    <p>Faculty: Faculty of Arts</p>
+                    <p>Location: Lecture Hall</p>
+
+                    <a href="/item/3">View Details</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+
+        <p class="footer-links">
+            <a href="/faq">FAQ</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

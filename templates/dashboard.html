@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="Campus Logo"
+                class="site-logo"
+            >
+
+            <div class="logo-text">
+                <h2>Campus</h2>
+                <span>Lost & Found</span>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/browse">Browse Items</a></li>
+                <li><a href="/report">Report</a></li>
+                <li><a href="/dashboard" class="active">Dashboard</a></li>
+                <li><a href="/profile">My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="/notifications" class="notification-link"
+               aria-label="Notifications" title="Notifications">
+                ♡
+            </a>
+
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="page-container">
+
+        <div class="page-heading">
+            <h1>Student Dashboard</h1>
+            <p>Manage your reports and follow their updates.</p>
+        </div>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>03</h3>
+                <p>Total Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>01</h3>
+                <p>Lost Items</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>02</h3>
+                <p>Found Items</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>01</h3>
+                <p>Possible Matches</p>
+            </div>
+
+        </section>
+
+        <!-- My Reports -->
+        <section class="dashboard-section">
+
+            <div class="section-top">
+
+                <h2>My Reports</h2>
+
+                <a href="/report" class="small-btn">
+                    + New Report
+                </a>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Type</th>
+                            <th>Faculty</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Wireless Headphones</td>
+                            <td>Found</td>
+                            <td>Engineering</td>
+                            <td>05 Dec 2026</td>
+                            <td>
+                                <span class="status-badge active">
+                                    Active
+                                </span>
+                            </td>
+                            <td><a href="/item/1">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>Student ID</td>
+                            <td>Lost</td>
+                            <td>Commerce</td>
+                            <td>03 Dec 2026</td>
+                            <td>
+                                <span class="status-badge matched">
+                                    Matched
+                                </span>
+                            </td>
+                            <td><a href="/item/2">View</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>Notebook</td>
+                            <td>Found</td>
+                            <td>Arts</td>
+                            <td>01 Dec 2026</td>
+                            <td>
+                                <span class="status-badge active">
+                                    Active
+                                </span>
+                            </td>
+                            <td><a href="/item/3">View</a></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Possible Matches -->
+        <section class="dashboard-section">
+
+            <h2>Possible Matches</h2>
+
+            <div class="match-card">
+
+                <div>
+                    <h3>Black Student ID</h3>
+                    <p>A possible match was found in another faculty.</p>
+                </div>
+
+                <a href="/browse" class="small-btn">
+                    View Match
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Campus Lost & Found. All rights reserved.</p>
+
+        <p class="footer-links">
+            <a href="/faq">FAQ</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

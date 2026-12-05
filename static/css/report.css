@@ -1,0 +1,86 @@
+
+/* =========================
+   Report Page
+========================= */
+
+.report-form {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #E5EAF0;
+    box-shadow: 0 4px 18px rgba(16, 42, 67, 0.07);
+}
+
+/* Form Fields */
+
+.report-form .form-group {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+    width: 100%;
+}
+
+/* Focus Effect */
+
+.report-form input:focus,
+.report-form select:focus,
+.report-form textarea:focus {
+    border-color: #168C91;
+    box-shadow: 0 0 0 3px rgba(22, 140, 145, 0.10);
+}
+
+/* File Input */
+
+.report-form input[type="file"] {
+    padding: 11px;
+    background-color: #F5F8FA;
+    border: 1px dashed #B8C9D6;
+    cursor: pointer;
+}
+
+.report-form input[type="file"]:hover {
+    border-color: #168C91;
+    background-color: #E8F3F4;
+}
+
+/* Textarea */
+
+.report-form textarea {
+    min-height: 120px;
+    line-height: 1.6;
+}
+
+/* Submit Button */
+
+.report-form .submit-btn {
+    margin-top: 10px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 600px) {
+
+    .report-form {
+        padding: 22px 18px;
+    }
+
+    .report-form .form-group {
+        margin-bottom: 18px;
+    }
+
+    .report-form .submit-btn {
+        width: 100%;
+    }
+
+}

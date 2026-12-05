@@ -1,0 +1,117 @@
+
+/* =========================
+   FAQ Page
+========================= */
+
+.faq-section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* FAQ Items */
+
+.faq-item {
+    background-color: #FFFFFF;
+    padding: 23px 25px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    border: 1px solid #EEF2F6;
+    border-left: 4px solid #168C91;
+    box-shadow: 0 3px 12px rgba(16, 42, 67, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(16, 42, 67, 0.08);
+    border-left-color: #102A43;
+}
+
+/* Questions */
+
+.faq-item h3 {
+    color: #102A43;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* Answers */
+
+.faq-item p {
+    color: #627D98;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================
+   Contact Section
+========================= */
+
+.faq-contact {
+    max-width: 900px;
+    margin: 40px auto 0;
+    padding: 40px 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #EEF2F6;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(16, 42, 67, 0.05);
+}
+
+.faq-contact h2 {
+    color: #102A43;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.faq-contact p {
+    color: #627D98;
+    font-size: 15px;
+    margin-bottom: 22px;
+    line-height: 1.7;
+}
+
+.faq-contact .report-btn {
+    display: inline-block;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .faq-section,
+    .faq-contact {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .faq-item {
+        padding: 20px 17px;
+    }
+
+    .faq-item h3 {
+        font-size: 16px;
+    }
+
+    .faq-item p {
+        font-size: 13px;
+    }
+
+    .faq-contact {
+        padding: 28px 15px;
+        margin-top: 30px;
+    }
+
+    .faq-contact h2 {
+        font-size: 22px;
+    }
+
+}
